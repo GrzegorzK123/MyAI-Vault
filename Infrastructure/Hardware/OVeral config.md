@@ -1,0 +1,6 @@
+
+
+Kompouterek
+`ITSOLUTIONSGK2`
+
+`10.20.1.10`
