@@ -1,0 +1,1011 @@
+
+==================================================
+ HOST INFORMATION
+==================================================
+
+# hostnamectl
+ Static hostname: bm02
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: 96440844fcc6458c8135ea0734d4050b
+         Boot ID: 478e702f6b9d4ce0a9b7092934ace20f
+    Product UUID: 58173c1f-2df7-c78d-e38c-f02f74ca3c02
+Operating System: Debian GNU/Linux 13 (trixie)
+          Kernel: Linux 7.0.14-36-pve
+    Architecture: x86-64
+ Hardware Vendor: ASUS
+  Hardware Model: PRIME TRX40-PRO S
+ Hardware Serial: System Serial Number
+Firmware Version: 2402
+   Firmware Date: Tue 2025-08-12
+    Firmware Age: 1y 4month 1w 5d
+
+# uptime
+ 20:21:01 up 32 min,  1 user,  load average: 0.08, 0.03, 0.01
+
+# pveversion -v
+proxmox-ve: 9.3.0 (running kernel: 7.0.14-36-pve)
+pve-manager: 9.3.1 (running version: 9.3.1/4cbab754a7da645d)
+proxmox-kernel-helper: 9.2.3
+proxmox-kernel-7.0: 7.0.14-36
+proxmox-kernel-7.0.14-36-pve-signed: 7.0.14-36
+proxmox-kernel-7.0.14-4-pve-signed: 7.0.14-4
+amd64-microcode: 3.20251202.1~bpo13+1
+ceph-fuse: 20.2.5-pve1
+corosync: 3.2.0-pve1
+criu: 4.1.1-1
+frr-pythontools: 10.6.1-1+pve3
+ifupdown2: 3.3.0-1+pmx14
+ksm-control-daemon: 1.5-1
+libjs-extjs: 7.0.0-9
+libproxmox-acme-perl: 1.7.3
+libproxmox-backup-qemu0: 2.0.4
+libproxmox-rs-perl: 0.4.4
+libpve-access-control: 9.2.6
+libpve-apiclient-perl: 3.4.3
+libpve-cluster-api-perl: 9.1.18
+libpve-cluster-perl: 9.1.18
+libpve-common-perl: 9.2.16
+libpve-guest-common-perl: 6.0.16
+libpve-http-server-perl: 6.0.7
+libpve-network-perl: 1.6.16
+libpve-notify-perl: 9.1.18
+libpve-rs-perl: 0.16.9
+libpve-storage-perl: 9.1.26
+libspice-server1: 0.15.2-1+b1
+lvm2: 2.03.31-2+pmx1
+lxc-pve: 7.0.0-3
+lxcfs: 7.0.0-pve1
+novnc-pve: 1.7.0-3
+proxmox-backup-client: 4.2.16-2
+proxmox-backup-file-restore: 4.2.16-2
+proxmox-backup-restore-image: 1.1.0
+proxmox-enterprise-support-keyring: 1.2
+proxmox-firewall: 1.2.7
+proxmox-kernel-helper: 9.2.3
+proxmox-mail-forward: 1.2.1
+proxmox-mini-journalreader: 1.7
+proxmox-offline-mirror-helper: 0.8.0
+proxmox-widget-toolkit: 5.2.24
+pve-cluster: 9.1.18
+pve-container: 6.1.30
+pve-docs: 9.3.1
+pve-edk2-firmware: 4.2026.08-1
+pve-esxi-import-tools: 1.0.1
+pve-firewall: 6.0.9
+pve-firmware: 3.18-10
+pve-ha-manager: 5.2.8
+pve-i18n: 3.12.3
+pve-notify-worker: 1.2.1
+pve-qemu-kvm: 11.1.3-7
+pve-xtermjs: 6.0.0-4
+qemu-server: 9.2.26
+smartmontools: 7.5-pve2
+spiceterm: 3.4.3
+swtpm: 0.10.2+pve3
+vncterm: 1.9.3
+zfsutils-linux: 2.4.4-pve1
+
+# uname -a
+Linux bm02 7.0.14-36-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-36 (2026-12-19T08:37Z) x86_64 GNU/Linux
+
+==================================================
+ CPU
+==================================================
+
+# lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           43 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  64
+On-line CPU(s) list:                     0-63
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen Threadripper 3970X 32-Core Processor
+CPU family:                              23
+Model:                                   49
+Thread(s) per core:                      2
+Core(s) per socket:                      32
+Socket(s):                               1
+Stepping:                                0
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      42%
+CPU max MHz:                             4550.8599
+CPU min MHz:                             575.7120
+BogoMIPS:                                7386.17
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr rdpru wbnoinvd arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca sev sev_es
+Virtualization:                          AMD-V
+L1d cache:                               1 MiB (32 instances)
+L1i cache:                               1 MiB (32 instances)
+L2 cache:                                16 MiB (32 instances)
+L3 cache:                                128 MiB (8 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-63
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; untrained return thunk; SMT enabled with STIBP protection
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+==================================================
+ MEMORY
+==================================================
+
+# free -h
+               total        used        free      shared  buff/cache   available
+Mem:           125Gi       4.9Gi       121Gi        68Mi       371Mi       120Gi
+Swap:             0B          0B          0B
+
+# dmidecode -t memory
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 3.2.0 present.
+
+Handle 0x0037, DMI type 16, 23 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 512 GB
+	Error Information Handle: 0x0036
+	Number Of Devices: 8
+
+Handle 0x003F, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x003E
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM 0
+	Bank Locator: P0 CHANNEL A
+	Type: Unknown
+	Type Detail: Unknown
+
+Handle 0x0041, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x0040
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 32 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: DIMM 1
+	Bank Locator: P0 CHANNEL A
+	Type: DDR4
+	Type Detail: Synchronous Unbuffered (Unregistered)
+	Speed: 2400 MT/s
+	Manufacturer: Kingston
+	Serial Number: 39DB0C5F
+	Asset Tag: Not Specified
+	Part Number: KF320.|16D4/32GX    
+	Rank: 2
+	Configured Memory Speed: 2400 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.2 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Unknown
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 32 GB
+	Cache Size: None
+	Logical Size: None
+
+Handle 0x0044, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x0043
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM 0
+	Bank Locator: P0 CHANNEL B
+	Type: Unknown
+	Type Detail: Unknown
+
+Handle 0x0046, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x0045
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 32 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: DIMM 1
+	Bank Locator: P0 CHANNEL B
+	Type: DDR4
+	Type Detail: Synchronous Unbuffered (Unregistered)
+	Speed: 2400 MT/s
+	Manufacturer: Kingston
+	Serial Number: 9ED75913
+	Asset Tag: Not Specified
+	Part Number: KF320.
+	Rank: 2
+	Configured Memory Speed: 2400 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.2 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Unknown
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 32 GB
+	Cache Size: None
+	Logical Size: None
+
+Handle 0x0049, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x0048
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM 0
+	Bank Locator: P0 CHANNEL C
+	Type: Unknown
+	Type Detail: Unknown
+
+Handle 0x004B, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x004A
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 32 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: DIMM 1
+	Bank Locator: P0 CHANNEL C
+	Type: DDR4
+	Type Detail: Synchronous Unbuffered (Unregistered)
+	Speed: 2400 MT/s
+	Manufacturer: Kingston
+	Serial Number: 39F32C1B
+	Asset Tag: Not Specified
+	Part Number: KF320.z16D4/32GX    
+	Rank: 2
+	Configured Memory Speed: 2400 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.2 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Unknown
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 32 GB
+	Cache Size: None
+	Logical Size: None
+
+Handle 0x004E, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x004D
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM 0
+	Bank Locator: P0 CHANNEL D
+	Type: Unknown
+	Type Detail: Unknown
+
+Handle 0x0050, DMI type 17, 84 bytes
+Memory Device
+	Array Handle: 0x0037
+	Error Information Handle: 0x004F
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 32 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: DIMM 1
+	Bank Locator: P0 CHANNEL D
+	Type: DDR4
+	Type Detail: Synchronous Unbuffered (Unregistered)
+	Speed: 2400 MT/s
+	Manufacturer: Kingston
+	Serial Number: B5F331D4
+	Asset Tag: Not Specified
+	Part Number: KF320.z16D4/32GX    
+	Rank: 2
+	Configured Memory Speed: 2400 MT/s
+	Minimum Voltage: 1.2 V
+	Maximum Voltage: 1.2 V
+	Configured Voltage: 1.2 V
+	Memory Technology: DRAM
+	Memory Operating Mode Capability: Volatile memory
+	Firmware Version: Unknown
+	Module Manufacturer ID: Bank 2, Hex 0x98
+	Module Product ID: Unknown
+	Memory Subsystem Controller Manufacturer ID: Unknown
+	Memory Subsystem Controller Product ID: Unknown
+	Non-Volatile Size: None
+	Volatile Size: 32 GB
+	Cache Size: None
+	Logical Size: None
+
+
+==================================================
+ PCI DEVICES
+==================================================
+
+# lspci -nnk
+00:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Root Complex [1022:1480]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+00:00.2 IOMMU [0806]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse IOMMU [1022:1481]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+00:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:01.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse GPP Bridge [1022:1483]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+	DeviceName:  Onboard IGD
+00:03.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:04.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:05.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:07.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:07.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+00:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:14.0 SMBus [0c05]: Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller [1022:790b] (rev 61)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: piix4_smbus
+	Kernel modules: i2c_piix4, sp5100_tco
+00:14.3 ISA bridge [0601]: Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge [1022:790e] (rev 51)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+00:18.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 0 [1022:1490]
+00:18.1 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 1 [1022:1491]
+00:18.2 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 2 [1022:1492]
+00:18.3 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 3 [1022:1493]
+	Kernel driver in use: k10temp
+	Kernel modules: k10temp
+00:18.4 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 4 [1022:1494]
+00:18.5 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 5 [1022:1495]
+00:18.6 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 6 [1022:1496]
+00:18.7 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship Device 24; Function 7 [1022:1497]
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation GA102 [GeForce RTX 3080] [10de:2206] (rev a1)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87b0]
+	Kernel driver in use: vfio-pci
+	Kernel modules: nvidia
+01:00.1 Audio device [0403]: NVIDIA Corporation GA102 High Definition Audio Controller [10de:1aef] (rev a1)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87b0]
+	Kernel driver in use: vfio-pci
+	Kernel modules: snd_hda_intel
+02:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Function [1022:148a]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+03:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Reserved SPP [1022:1485]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+03:00.3 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Starship USB 3.0 Host Controller [1022:148c]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+20:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Root Complex [1022:1480]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+20:00.2 IOMMU [0806]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse IOMMU [1022:1481]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+20:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:03.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:04.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:05.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:07.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:07.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+20:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+20:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+21:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Function [1022:148a]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+22:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Reserved SPP [1022:1485]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+22:00.1 Encryption controller [1080]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Cryptographic Coprocessor PSPCPP [1022:1486]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: ccp
+	Kernel modules: ccp
+22:00.3 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Starship USB 3.0 Host Controller [1022:148c]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+22:00.4 Audio device [0403]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse HD Audio Controller [1022:1487]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:874f]
+	Kernel modules: snd_hda_intel
+40:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Root Complex [1022:1480]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+40:00.2 IOMMU [0806]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse IOMMU [1022:1481]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+40:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:01.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse GPP Bridge [1022:1483]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+40:01.3 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse GPP Bridge [1022:1483]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+40:01.4 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse GPP Bridge [1022:1483]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+40:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:03.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:04.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:05.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:07.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:07.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+40:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+40:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+41:00.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse Switch Upstream [1022:57ad]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+42:01.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse PCIe GPP Bridge [1022:57a3]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+42:05.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse PCIe GPP Bridge [1022:57a3]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+42:08.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse PCIe GPP Bridge [1022:57a4]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+42:09.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse PCIe GPP Bridge [1022:57a4]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+42:0a.0 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Matisse PCIe GPP Bridge [1022:57a4]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+43:00.0 Non-Volatile memory controller [0108]: Seagate Technology PLC E18 PCIe SSD [1bb1:5018] (rev 01)
+	Subsystem: Seagate Technology PLC E18 PCIe SSD [1bb1:5018]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+44:00.0 Ethernet controller [0200]: Intel Corporation I211 Gigabit Network Connection [8086:1539] (rev 03)
+	Subsystem: ASUSTeK Computer Inc. Device [1043:85f0]
+	Kernel driver in use: igb
+	Kernel modules: igb
+45:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Reserved SPP [1022:1485]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+45:00.1 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Matisse USB 3.0 Host Controller [1022:149c]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+45:00.3 USB controller [0c03]: Advanced Micro Devices, Inc. [AMD] Matisse USB 3.0 Host Controller [1022:149c]
+	Subsystem: Advanced Micro Devices, Inc. [AMD] Device [1022:148c]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+46:00.0 SATA controller [0106]: Advanced Micro Devices, Inc. [AMD] FCH SATA Controller [AHCI mode] [1022:7901] (rev 51)
+	Subsystem: Advanced Micro Devices, Inc. [AMD] FCH SATA Controller [AHCI mode] [1022:7901]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+47:00.0 SATA controller [0106]: Advanced Micro Devices, Inc. [AMD] FCH SATA Controller [AHCI mode] [1022:7901] (rev 51)
+	Subsystem: Advanced Micro Devices, Inc. [AMD] FCH SATA Controller [AHCI mode] [1022:7901]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+48:00.0 Non-Volatile memory controller [0108]: Seagate Technology PLC E18 PCIe SSD [1bb1:5018] (rev 01)
+	Subsystem: Seagate Technology PLC E18 PCIe SSD [1bb1:5018]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+49:00.0 Non-Volatile memory controller [0108]: Seagate Technology PLC E18 PCIe SSD [1bb1:5018] (rev 01)
+	Subsystem: Seagate Technology PLC E18 PCIe SSD [1bb1:5018]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+4a:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Function [1022:148a]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+4b:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Reserved SPP [1022:1485]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+60:00.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Root Complex [1022:1480]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+60:00.2 IOMMU [0806]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse IOMMU [1022:1481]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+60:01.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:02.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:03.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:04.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:05.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:07.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:07.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+60:08.0 Host bridge [0600]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Host Bridge [1022:1482]
+60:08.1 PCI bridge [0604]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Internal PCIe GPP Bridge 0 to bus[E:B] [1022:1484]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+61:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse PCIe Dummy Function [1022:148a]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+62:00.0 Non-Essential Instrumentation [1300]: Advanced Micro Devices, Inc. [AMD] Starship/Matisse Reserved SPP [1022:1485]
+	Subsystem: ASUSTeK Computer Inc. Device [1043:87cb]
+
+==================================================
+ GPU
+==================================================
+
+# nvidia-smi
+NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.
+
+
+==================================================
+ STORAGE DEVICES
+==================================================
+
+# lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT,MODEL
+NAME         SIZE TYPE FSTYPE      MOUNTPOINT MODEL
+sda          2.7T disk                        WDC WD30EFRX-68EUZN0
+├─sda1       2.7T part zfs_member             
+└─sda9         8M part                        
+sdb          2.7T disk                        WDC WD30EFRX-68EUZN0
+├─sdb1       2.7T part zfs_member             
+└─sdb9         8M part                        
+zd0          500G disk                        
+├─zd0p1        1M part                        
+├─zd0p2        2G part ext4                   
+└─zd0p3      498G part LVM2_member            
+zd16          20G disk                        
+├─zd16p1    18.9G part ext4                   
+├─zd16p2       1K part                        
+└─zd16p5     1.1G part swap                   
+zd32          64G disk                        
+zd48          32G disk                        
+└─zd48p1      32G part ext4                   
+nvme1n1      3.6T disk                        Seagate FireCuda 530 ZP4000GM30013
+├─nvme1n1p1 1007K part                        
+├─nvme1n1p2    1G part vfat                   
+└─nvme1n1p3  3.6T part zfs_member             
+nvme0n1      3.6T disk                        Seagate FireCuda 530 ZP4000GM30023
+├─nvme0n1p1 1007K part                        
+├─nvme0n1p2    1G part vfat                   
+└─nvme0n1p3  3.6T part zfs_member             
+nvme2n1      3.6T disk                        Seagate FireCuda 530 ZP4000GM30013
+├─nvme2n1p1 1007K part                        
+├─nvme2n1p2    1G part vfat                   
+└─nvme2n1p3  3.6T part zfs_member             
+
+# pvesm status
+Name             Type     Status     Total (KiB)      Used (KiB) Available (KiB)        %
+backup            dir     active      2828529792         8092032      2820437760    0.29%
+local             dir     active      7645317120          127104      7645190016    0.00%
+local-zfs     zfspool     active      7659785575        14595439      7645190135    0.19%
+
+# df -hT
+Filesystem          Type      Size  Used Avail Use% Mounted on
+udev                devtmpfs   63G     0   63G   0% /dev
+tmpfs               tmpfs      13G  2.9M   13G   1% /run
+rpool/ROOT/pve-1    zfs       7.2T  5.0G  7.2T   1% /
+tmpfs               tmpfs      63G   66M   63G   1% /dev/shm
+efivarfs            efivarfs  128K   57K   67K  47% /sys/firmware/efi/efivars
+tmpfs               tmpfs     5.0M     0  5.0M   0% /run/lock
+tmpfs               tmpfs      63G     0   63G   0% /tmp
+tmpfs               tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+rpool               zfs       7.2T  256K  7.2T   1% /rpool
+rpool/var-lib-vz    zfs       7.2T  125M  7.2T   1% /var/lib/vz
+rpool/ROOT          zfs       7.2T  128K  7.2T   1% /rpool/ROOT
+rpool/data          zfs       7.2T  128K  7.2T   1% /rpool/data
+tank-backup         zfs       2.7T  128K  2.7T   1% /tank-backup
+tank-backup/proxmox zfs       2.7T  7.8G  2.7T   1% /tank-backup/proxmox
+/dev/fuse           fuse      128M   24K  128M   1% /etc/pve
+tmpfs               tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs               tmpfs      13G  8.0K   13G   1% /run/user/0
+
+# zpool status
+  pool: rpool
+ state: ONLINE
+  scan: scrub repaired 0B in 00:00:15 with 0 errors on Sun Nov  8 00:24:16 2026
+config:
+
+	NAME                                 STATE     READ WRITE CKSUM
+	rpool                                ONLINE       0     0     0
+	  raidz1-0                           ONLINE       0     0     0
+	    nvme-eui.6479a7755f0030e9-part3  ONLINE       0     0     0
+	    nvme-eui.6479a765af00162d-part3  ONLINE       0     0     0
+	    nvme-eui.6479a765af001817-part3  ONLINE       0     0     0
+
+errors: No known data errors
+
+  pool: tank-backup
+ state: ONLINE
+  scan: scrub repaired 0B in 00:01:07 with 0 errors on Sun Nov  8 00:25:09 2026
+config:
+
+	NAME                                          STATE     READ WRITE CKSUM
+	tank-backup                                   ONLINE       0     0     0
+	  mirror-0                                    ONLINE       0     0     0
+	    ata-WDC_WD30EFRX-68EUZN0_WD-WMC4N0823890  ONLINE       0     0     0
+	    ata-WDC_WD30EFRX-68EUZN0_WD-WMC4N2101506  ONLINE       0     0     0
+
+errors: No known data errors
+
+==================================================
+ NETWORK
+==================================================
+
+# ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+nic0             UP             
+vmbr0            UP             10.20.0.11/16 fe80::f22f:74ff:feca:3c02/64 
+tap151i0         UNKNOWN        
+fwbr151i0        UP             
+fwpr151p0@fwln151i0 UP             
+fwln151i0@fwpr151p0 UP             
+
+# ip route
+default via 10.20.0.1 dev vmbr0 proto kernel onlink 
+10.20.0.0/16 dev vmbr0 proto kernel scope link src 10.20.0.11 
+
+# bridge link
+2: nic0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master vmbr0 state forwarding priority 32 cost 5 
+4: tap151i0: <BROADCAST,MULTICAST,PROMISC,UP,LOWER_UP> mtu 1500 master fwbr151i0 state forwarding priority 32 cost 2 
+6: fwpr151p0@fwln151i0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master vmbr0 state forwarding priority 32 cost 2 
+7: fwln151i0@fwpr151p0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master fwbr151i0 state forwarding priority 32 cost 2 
+
+# cat /etc/network/interfaces
+# network interface settings; autogenerated
+# Please do NOT modify this file directly, unless you know what
+# you're doing.
+#
+# If you want to manage parts of the network configuration manually,
+# please utilize the 'source' or 'source-directory' directives to do
+# so.
+# PVE will preserve these directives, but will NOT read its network
+# configuration from sourced files, so do not attempt to move any of
+# the PVE managed interfaces into external files!
+
+auto lo
+iface lo inet loopback
+
+iface nic0 inet manual
+
+auto vmbr0
+iface vmbr0 inet static
+	address 10.20.0.11/16
+	gateway 10.20.0.1
+	bridge-ports nic0
+	bridge-stp off
+	bridge-fd 0
+#External LAN
+
+source /etc/network/interfaces.d/*
+
+==================================================
+ VIRTUAL MACHINES
+==================================================
+
+# qm list
+      VMID NAME                 STATUS     MEM(MiB)   BOOTDISK(GiB) PID       
+       145 sz01                 stopped    98304            500.00 0         
+       151 dns01                running    4096              20.00 2957      
+       701 UbuntuAI             stopped    16384             64.00 0         
+       901 tpl-debian13-v1      stopped    32000             32.00 0         
+
+==================================================
+ VM CONFIGURATIONS
+==================================================
+
+--- VM 145 ---
+agent: 1
+balloon: 4096
+boot: order=scsi0;ide2;net0
+cores: 64
+cpu: x86-64-v2-AES
+description: Ubuntu 24 LTS dla Szymka na Gitlab Agent%C3%B3w i Agent%C3%B3w AI
+ide2: backup:iso/ubuntu-24.04.4-live-server-amd64.iso,media=cdrom,size=3325654K
+memory: 98304
+meta: creation-qemu=11.0.0,ctime=1782764452
+name: sz01
+net0: virtio=BC:24:11:BC:DD:9A,bridge=vmbr0,firewall=1
+numa: 0
+ostype: l26
+scsi0: local-zfs:vm-145-disk-0,iothread=1,size=500G
+scsihw: virtio-scsi-single
+smbios1: uuid=a4372131-361e-4d6e-b05d-69d15473555c
+sockets: 1
+startup: order=10,up=10
+tags: ubuntu24
+vmgenid: d52e88ec-d2a0-41e9-bf89-08ade9376d2d
+
+--- VM 151 ---
+agent: 1
+balloon: 1024
+boot: order=scsi0;ide2;net0
+cores: 2
+cpu: x86-64-v2-AES
+ide2: backup:iso/debian-13.5.0-amd64-netinst.iso,media=cdrom,size=755M
+memory: 4096
+meta: creation-qemu=11.0.0,ctime=1782766895
+name: dns01
+net0: virtio=BC:24:11:1D:56:0B,bridge=vmbr0,firewall=1
+numa: 0
+onboot: 1
+ostype: l26
+scsi0: local-zfs:vm-151-disk-0,iothread=1,size=20G
+scsihw: virtio-scsi-single
+smbios1: uuid=906e8deb-7212-44d4-a8a6-f5bd3afb973b
+sockets: 1
+startup: order=1,up=5
+tags: debian13
+vmgenid: 5b11b870-0155-4cfe-8823-b6e58b461b50
+
+--- VM 701 ---
+agent: 0
+boot: order=scsi0;ide2;net0
+cores: 16
+cpu: x86-64-v2-AES
+hostpci0: 0000:01:00,x-vga=1
+ide2: backup:iso/ubuntu-24.04.4-live-server-amd64.iso,media=cdrom,size=3325654K
+memory: 16384
+meta: creation-qemu=11.0.2,ctime=1784038872
+name: UbuntuAI
+net0: virtio=BC:24:11:30:31:CE,bridge=vmbr0,firewall=1
+numa: 0
+ostype: l26
+scsi0: local-zfs:vm-701-disk-0,iothread=1,size=64G,ssd=1
+scsihw: virtio-scsi-single
+smbios1: uuid=afbe0590-32d3-4a7e-bc41-188a99ab3cc1
+sockets: 1
+tags: ubuntu24
+vmgenid: ce36f36a-970a-4fa1-87ef-7b43b3e7b3ea
+
+--- VM 901 ---
+agent: 1
+boot: order=scsi0;ide2;net0
+cores: 60
+cpu: x86-64-v2-AES
+ide2: backup:iso/debian-13.5.0-amd64-netinst.iso,media=cdrom,size=755M
+memory: 32000
+meta: creation-qemu=11.0.0,ctime=1782760798
+name: tpl-debian13-v1
+net0: virtio=BC:24:11:4E:A2:99,bridge=vmbr0,firewall=1
+numa: 0
+ostype: l26
+scsi0: local-zfs:vm-901-disk-0,iothread=1,size=32G
+scsihw: virtio-scsi-single
+smbios1: uuid=c5c5f939-7ee4-40f3-a968-b734d68c7627
+sockets: 1
+tags: debian13
+vmgenid: d6d77e93-90ca-4cc0-b958-32eca8034a61
+
+==================================================
+ LXC CONTAINERS
+==================================================
+
+# pct list
+
+==================================================
+ IOMMU
+==================================================
+/sys/kernel/iommu_groups/0/devices/0000:60:01.0
+/sys/kernel/iommu_groups/10/devices/0000:62:00.0
+/sys/kernel/iommu_groups/11/devices/0000:40:01.0
+/sys/kernel/iommu_groups/12/devices/0000:40:01.1
+/sys/kernel/iommu_groups/13/devices/0000:40:01.3
+/sys/kernel/iommu_groups/14/devices/0000:40:01.4
+/sys/kernel/iommu_groups/15/devices/0000:40:02.0
+/sys/kernel/iommu_groups/16/devices/0000:40:03.0
+/sys/kernel/iommu_groups/17/devices/0000:40:04.0
+/sys/kernel/iommu_groups/18/devices/0000:40:05.0
+/sys/kernel/iommu_groups/19/devices/0000:40:07.0
+/sys/kernel/iommu_groups/1/devices/0000:60:02.0
+/sys/kernel/iommu_groups/20/devices/0000:40:07.1
+/sys/kernel/iommu_groups/21/devices/0000:40:08.0
+/sys/kernel/iommu_groups/22/devices/0000:40:08.1
+/sys/kernel/iommu_groups/23/devices/0000:41:00.0
+/sys/kernel/iommu_groups/24/devices/0000:42:01.0
+/sys/kernel/iommu_groups/25/devices/0000:42:05.0
+/sys/kernel/iommu_groups/26/devices/0000:42:08.0
+/sys/kernel/iommu_groups/26/devices/0000:45:00.0
+/sys/kernel/iommu_groups/26/devices/0000:45:00.1
+/sys/kernel/iommu_groups/26/devices/0000:45:00.3
+/sys/kernel/iommu_groups/27/devices/0000:42:09.0
+/sys/kernel/iommu_groups/27/devices/0000:46:00.0
+/sys/kernel/iommu_groups/28/devices/0000:42:0a.0
+/sys/kernel/iommu_groups/28/devices/0000:47:00.0
+/sys/kernel/iommu_groups/29/devices/0000:43:00.0
+/sys/kernel/iommu_groups/2/devices/0000:60:03.0
+/sys/kernel/iommu_groups/30/devices/0000:44:00.0
+/sys/kernel/iommu_groups/31/devices/0000:48:00.0
+/sys/kernel/iommu_groups/32/devices/0000:49:00.0
+/sys/kernel/iommu_groups/33/devices/0000:4a:00.0
+/sys/kernel/iommu_groups/34/devices/0000:4b:00.0
+/sys/kernel/iommu_groups/35/devices/0000:20:01.0
+/sys/kernel/iommu_groups/36/devices/0000:20:02.0
+/sys/kernel/iommu_groups/37/devices/0000:20:03.0
+/sys/kernel/iommu_groups/38/devices/0000:20:04.0
+/sys/kernel/iommu_groups/39/devices/0000:20:05.0
+/sys/kernel/iommu_groups/3/devices/0000:60:04.0
+/sys/kernel/iommu_groups/40/devices/0000:20:07.0
+/sys/kernel/iommu_groups/41/devices/0000:20:07.1
+/sys/kernel/iommu_groups/42/devices/0000:20:08.0
+/sys/kernel/iommu_groups/43/devices/0000:20:08.1
+/sys/kernel/iommu_groups/44/devices/0000:21:00.0
+/sys/kernel/iommu_groups/45/devices/0000:22:00.0
+/sys/kernel/iommu_groups/46/devices/0000:22:00.1
+/sys/kernel/iommu_groups/47/devices/0000:22:00.3
+/sys/kernel/iommu_groups/48/devices/0000:22:00.4
+/sys/kernel/iommu_groups/49/devices/0000:00:01.0
+/sys/kernel/iommu_groups/4/devices/0000:60:05.0
+/sys/kernel/iommu_groups/50/devices/0000:00:01.1
+/sys/kernel/iommu_groups/51/devices/0000:00:02.0
+/sys/kernel/iommu_groups/52/devices/0000:00:03.0
+/sys/kernel/iommu_groups/53/devices/0000:00:04.0
+/sys/kernel/iommu_groups/54/devices/0000:00:05.0
+/sys/kernel/iommu_groups/55/devices/0000:00:07.0
+/sys/kernel/iommu_groups/56/devices/0000:00:07.1
+/sys/kernel/iommu_groups/57/devices/0000:00:08.0
+/sys/kernel/iommu_groups/58/devices/0000:00:08.1
+/sys/kernel/iommu_groups/59/devices/0000:00:14.0
+/sys/kernel/iommu_groups/59/devices/0000:00:14.3
+/sys/kernel/iommu_groups/5/devices/0000:60:07.0
+/sys/kernel/iommu_groups/60/devices/0000:00:18.0
+/sys/kernel/iommu_groups/60/devices/0000:00:18.1
+/sys/kernel/iommu_groups/60/devices/0000:00:18.2
+/sys/kernel/iommu_groups/60/devices/0000:00:18.3
+/sys/kernel/iommu_groups/60/devices/0000:00:18.4
+/sys/kernel/iommu_groups/60/devices/0000:00:18.5
+/sys/kernel/iommu_groups/60/devices/0000:00:18.6
+/sys/kernel/iommu_groups/60/devices/0000:00:18.7
+/sys/kernel/iommu_groups/61/devices/0000:01:00.0
+/sys/kernel/iommu_groups/61/devices/0000:01:00.1
+/sys/kernel/iommu_groups/62/devices/0000:02:00.0
+/sys/kernel/iommu_groups/63/devices/0000:03:00.0
+/sys/kernel/iommu_groups/64/devices/0000:03:00.3
+/sys/kernel/iommu_groups/6/devices/0000:60:07.1
+/sys/kernel/iommu_groups/7/devices/0000:60:08.0
+/sys/kernel/iommu_groups/8/devices/0000:60:08.1
+/sys/kernel/iommu_groups/9/devices/0000:61:00.0
+
+==================================================
+ FAILED SERVICES
+==================================================
+
+# systemctl --failed
+  UNIT                        LOAD   ACTIVE SUB    DESCRIPTION
+● nvidia-persistenced.service loaded failed failed NVIDIA Persistence Daemon
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+1 loaded units listed.
+
+==================================================
+ TEMPERATURES
+==================================================
+
+# sensors
+k10temp-pci-00c3
+Adapter: PCI adapter
+Tctl:         +48.0°C  
+Tccd1:        +32.5°C  
+Tccd3:        +38.2°C  
+Tccd5:        +37.2°C  
+Tccd7:        +32.5°C  
+
+nvme-pci-4300
+Adapter: PCI adapter
+Composite:    +25.9°C  (low  = -20.1°C, high = +89.8°C)
+                       (crit = +94.8°C)
+
+nvme-pci-4800
+Adapter: PCI adapter
+Composite:    +33.9°C  (low  = -20.1°C, high = +89.8°C)
+                       (crit = +94.8°C)
+
+nct6798-isa-0290
+Adapter: ISA adapter
+in0:                        1.42 V  (min =  +0.00 V, max =  +1.74 V)
+in1:                      992.00 mV (min =  +0.00 V, max =  +0.00 V)  ALARM
+in2:                        3.41 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in3:                        3.28 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in4:                        1.74 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in5:                      592.00 mV (min =  +0.00 V, max =  +0.00 V)
+in6:                      880.00 mV (min =  +0.00 V, max =  +0.00 V)  ALARM
+in7:                        3.39 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in8:                        3.34 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in9:                        1.81 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in10:                     368.00 mV (min =  +0.00 V, max =  +0.00 V)  ALARM
+in11:                       1.18 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in12:                       1.02 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in13:                       1.18 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+in14:                       1.78 V  (min =  +0.00 V, max =  +0.00 V)  ALARM
+fan1:                        0 RPM  (min =    0 RPM)
+fan2:                      795 RPM  (min =    0 RPM)
+fan3:                        0 RPM  (min =    0 RPM)
+fan5:                      785 RPM  (min =    0 RPM)
+fan6:                        0 RPM  (min =    0 RPM)
+fan7:                        0 RPM  (min =    0 RPM)
+SYSTIN:                    +30.0°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +125.0°C)  sensor = thermistor
+CPUTIN:                    +32.5°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +125.0°C)  sensor = thermistor
+AUXTIN0:                   +32.0°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +125.0°C)  sensor = thermistor
+AUXTIN1:                   +85.0°C  (high = +80.0°C, hyst = +75.0°C)  ALARM
+                                    (crit = +100.0°C)  sensor = thermistor
+AUXTIN2:                   +16.0°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +125.0°C)  sensor = thermistor
+AUXTIN3:                   -20.0°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +100.0°C)  sensor = thermistor
+AUXTIN4:                   +50.0°C  (high = +80.0°C, hyst = +75.0°C)
+                                    (crit = +100.0°C)
+PECI Agent 0 Calibration:  +43.0°C  (high = +80.0°C, hyst = +75.0°C)
+PCH_CHIP_CPU_MAX_TEMP:      +0.0°C  
+PCH_CHIP_TEMP:              +0.0°C  
+PCH_CPU_TEMP:               +0.0°C  
+PCH_MCH_TEMP:               +0.0°C  
+TSI0_TEMP:                 +47.9°C  
+TSI1_TEMP:                 +59.8°C  
+pwm1:                          93%  (mode = pwm)
+pwm2:                          58%  (mode = pwm)
+pwm3:                          93%  (mode = pwm)
+pwm5:                          58%  (mode = pwm)
+pwm6:                         128%  (mode = pwm)
+pwm7:                         128%  (mode = pwm)
+intrusion0:               ALARM
+intrusion1:               ALARM
+beep_enable:              disabled
+
+nvme-pci-4900
+Adapter: PCI adapter
+Composite:    +34.9°C  (low  = -20.1°C, high = +89.8°C)
+                       (crit = +94.8°C)
+
+
+==================================================
+ END
+==================================================
+Report saved to: /root/proxmox-summary-bm02-20261224-202101.txt

@@ -1,0 +1,577 @@
+
+==================================================
+ HOST INFORMATION
+==================================================
+
+# hostnamectl
+ Static hostname: bm01
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: b9deac70bd574a0495c591f82996a136
+         Boot ID: c265dbcc5bbc449ea90ebf88930f5953
+    Product UUID: 4c4c4544-0031-3010-8039-cac04f445032
+Operating System: Debian GNU/Linux 13 (trixie)
+          Kernel: Linux 7.0.14-36-pve
+    Architecture: x86-64
+ Hardware Vendor: Dell Inc.
+  Hardware Model: Precision Tower 3420
+ Hardware Serial: J109DP2
+Firmware Version: 2.22.0
+   Firmware Date: Wed 2022-07-13
+    Firmware Age: 4y 5month 1w 5d
+
+# uptime
+ 20:17:25 up 16 min,  1 user,  load average: 0.00, 0.03, 0.00
+
+# pveversion -v
+proxmox-ve: 9.3.0 (running kernel: 7.0.14-36-pve)
+pve-manager: 9.3.1 (running version: 9.3.1/4cbab754a7da645d)
+proxmox-kernel-helper: 9.2.3
+proxmox-kernel-7.0: 7.0.14-36
+proxmox-kernel-7.0.14-36-pve-signed: 7.0.14-36
+proxmox-kernel-7.0.12-1-pve-signed: 7.0.12-1
+proxmox-kernel-7.0.2-6-pve-signed: 7.0.2-6
+ceph-fuse: 20.2.5-pve1
+corosync: 3.2.0-pve1
+criu: 4.1.1-1
+frr-pythontools: 10.6.1-1+pve3
+ifupdown2: 3.3.0-1+pmx14
+intel-microcode: 3.20260925.1~deb13u1
+ksm-control-daemon: 1.5-1
+libjs-extjs: 7.0.0-9
+libproxmox-acme-perl: 1.7.3
+libproxmox-backup-qemu0: 2.0.4
+libproxmox-rs-perl: 0.4.4
+libpve-access-control: 9.2.6
+libpve-apiclient-perl: 3.4.3
+libpve-cluster-api-perl: 9.1.18
+libpve-cluster-perl: 9.1.18
+libpve-common-perl: 9.2.16
+libpve-guest-common-perl: 6.0.16
+libpve-http-server-perl: 6.0.7
+libpve-network-perl: 1.6.16
+libpve-notify-perl: 9.1.18
+libpve-rs-perl: 0.16.9
+libpve-storage-perl: 9.1.26
+libspice-server1: 0.15.2-1+b1
+lvm2: 2.03.31-2+pmx1
+lxc-pve: 7.0.0-3
+lxcfs: 7.0.0-pve1
+novnc-pve: 1.7.0-3
+proxmox-backup-client: 4.2.16-2
+proxmox-backup-file-restore: 4.2.16-2
+proxmox-backup-restore-image: 1.1.0
+proxmox-enterprise-support-keyring: 1.2
+proxmox-firewall: 1.2.7
+proxmox-kernel-helper: 9.2.3
+proxmox-mail-forward: 1.2.1
+proxmox-mini-journalreader: 1.7
+proxmox-offline-mirror-helper: 0.8.0
+proxmox-widget-toolkit: 5.2.24
+pve-cluster: 9.1.18
+pve-container: 6.1.30
+pve-docs: 9.3.1
+pve-edk2-firmware: 4.2026.08-1
+pve-esxi-import-tools: 1.0.1
+pve-firewall: 6.0.9
+pve-firmware: 3.18-10
+pve-ha-manager: 5.2.8
+pve-i18n: 3.12.3
+pve-notify-worker: 1.2.1
+pve-qemu-kvm: 11.1.3-7
+pve-xtermjs: 6.0.0-4
+qemu-server: 9.2.26
+smartmontools: 7.5-pve2
+spiceterm: 3.4.3
+swtpm: 0.10.2+pve3
+vncterm: 1.9.3
+zfsutils-linux: 2.4.4-pve1
+
+# uname -a
+Linux bm01 7.0.14-36-pve #1 SMP PREEMPT_DYNAMIC PMX 7.0.14-36 (2026-12-19T08:37Z) x86_64 GNU/Linux
+
+==================================================
+ CPU
+==================================================
+
+# lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-7600 CPU @ 3.50GHz
+CPU family:                              6
+Model:                                   158
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                9
+CPU(s) scaling MHz:                      98%
+CPU max MHz:                             4100.0000
+CPU min MHz:                             800.0000
+BogoMIPS:                                6999.82
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               128 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                1 MiB (4 instances)
+L3 cache:                                6 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Vulnerable
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             KVM: Mitigation: Split huge pages
+Vulnerability L1tf:                      Mitigation; PTE Inversion; VMX conditional cache flushes, SMT disabled
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT disabled
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT disabled
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Mitigation; Microcode
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; TSX disabled
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+
+==================================================
+ MEMORY
+==================================================
+
+# free -h
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       2.3Gi        13Gi        67Mi       250Mi        13Gi
+Swap:             0B          0B          0B
+
+# dmidecode -t memory
+# dmidecode 3.6
+Getting SMBIOS data from sysfs.
+SMBIOS 3.0.0 present.
+
+Handle 0x0009, DMI type 16, 23 bytes
+Physical Memory Array
+	Location: System Board Or Motherboard
+	Use: System Memory
+	Error Correction Type: None
+	Maximum Capacity: 64 GB
+	Error Information Handle: Not Provided
+	Number Of Devices: 4
+
+Handle 0x000A, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0009
+	Error Information Handle: Not Provided
+	Total Width: 64 bits
+	Data Width: 64 bits
+	Size: 16 GB
+	Form Factor: DIMM
+	Set: None
+	Locator: DIMM1
+	Bank Locator: Not Specified
+	Type: DDR4
+	Type Detail: Synchronous Unbuffered (Unregistered)
+	Speed: 2400 MT/s
+	Manufacturer: 01980000802C
+	Serial Number: D118D0F3
+	Asset Tag: 04180700
+	Part Number: KYXC0V-MIB          
+	Rank: 2
+	Configured Memory Speed: 2400 MT/s
+	Minimum Voltage: Unknown
+	Maximum Voltage: Unknown
+	Configured Voltage: 1.2 V
+
+Handle 0x000B, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0009
+	Error Information Handle: Not Provided
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM2
+	Bank Locator: Not Specified
+	Type: Unknown
+	Type Detail: None
+
+Handle 0x000C, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0009
+	Error Information Handle: Not Provided
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM3
+	Bank Locator: Not Specified
+	Type: Unknown
+	Type Detail: None
+
+Handle 0x000D, DMI type 17, 40 bytes
+Memory Device
+	Array Handle: 0x0009
+	Error Information Handle: Not Provided
+	Total Width: Unknown
+	Data Width: Unknown
+	Size: No Module Installed
+	Form Factor: Unknown
+	Set: None
+	Locator: DIMM4
+	Bank Locator: Not Specified
+	Type: Unknown
+	Type Detail: None
+
+
+==================================================
+ PCI DEVICES
+==================================================
+
+# lspci -nnk
+00:00.0 Host bridge [0600]: Intel Corporation Xeon E3-1200 v6/7th Gen Core Processor Host Bridge/DRAM Registers [8086:591f] (rev 05)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: skl_uncore
+00:01.0 PCI bridge [0604]: Intel Corporation 6th-10th Gen Core Processor PCIe Controller (x16) [8086:1901] (rev 05)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:02.0 VGA compatible controller [0300]: Intel Corporation HD Graphics 630 [8086:5912] (rev 04)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: i915
+	Kernel modules: i915
+00:14.0 USB controller [0c03]: Intel Corporation 100 Series/C230 Series Chipset Family USB 3.0 xHCI Controller [8086:a12f] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: xhci_hcd
+	Kernel modules: xhci_pci
+00:14.2 Signal processing controller [1180]: Intel Corporation 100 Series/C230 Series Chipset Family Thermal Subsystem [8086:a131] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: intel_pch_thermal
+	Kernel modules: intel_pch_thermal
+00:16.0 Communication controller [0780]: Intel Corporation 100 Series/C230 Series Chipset Family MEI Controller #1 [8086:a13a] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: mei_me
+	Kernel modules: mei_me
+00:17.0 SATA controller [0106]: Intel Corporation Q170/Q150/B150/H170/H110/Z170/CM236 Chipset SATA Controller [AHCI Mode] [8086:a102] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: ahci
+	Kernel modules: ahci
+00:1b.0 PCI bridge [0604]: Intel Corporation 100 Series/C230 Series Chipset Family PCI Express Root Port #17 [8086:a167] (rev f1)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1c.0 PCI bridge [0604]: Intel Corporation 100 Series/C230 Series Chipset Family PCI Express Root Port #6 [8086:a115] (rev f1)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1d.0 PCI bridge [0604]: Intel Corporation 100 Series/C230 Series Chipset Family PCI Express Root Port #9 [8086:a118] (rev f1)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+00:1f.0 ISA bridge [0601]: Intel Corporation C236 Chipset LPC/eSPI Controller [8086:a149] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+00:1f.2 Memory controller [0580]: Intel Corporation 100 Series/C230 Series Chipset Family Power Management Controller [8086:a121] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+00:1f.3 Audio device [0403]: Intel Corporation 100 Series/C230 Series Chipset Family HD Audio Controller [8086:a170] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: snd_hda_intel
+	Kernel modules: snd_soc_avs, snd_hda_intel
+00:1f.4 SMBus [0c05]: Intel Corporation 100 Series/C230 Series Chipset Family SMBus [8086:a123] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: i801_smbus
+	Kernel modules: i2c_i801
+00:1f.6 Ethernet controller [0200]: Intel Corporation Ethernet Connection (2) I219-LM [8086:15b7] (rev 31)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: e1000e
+	Kernel modules: e1000e
+01:00.0 Non-Volatile memory controller [0108]: Samsung Electronics Co Ltd NVMe SSD Controller SM981/PM981/PM983 [144d:a808]
+	Subsystem: Samsung Electronics Co Ltd SSD 970 EVO/PRO [144d:a801]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+02:00.0 Non-Volatile memory controller [0108]: ADATA Technology Co., Ltd. XPG SX8200 Pro PCIe Gen3x4 M.2 2280 Solid State Drive [1cc1:8201] (rev 03)
+	Subsystem: ADATA Technology Co., Ltd. XPG SX8200 Pro PCIe Gen3x4 M.2 2280 Solid State Drive [1cc1:8201]
+	Kernel driver in use: nvme
+	Kernel modules: nvme
+03:00.0 Unassigned class [ff00]: Realtek Semiconductor Co., Ltd. RTS525A PCI Express Card Reader [10ec:525a] (rev 01)
+	Subsystem: Dell Device [1028:06c7]
+	Kernel driver in use: rtsx_pci
+	Kernel modules: rtsx_pci
+04:00.0 PCI bridge [0604]: ASMedia Technology Inc. ASM1806 4-Port PCIe x2 Gen2 Packet Switch [1b21:1806] (rev 01)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+05:00.0 PCI bridge [0604]: ASMedia Technology Inc. ASM1806 4-Port PCIe x2 Gen2 Packet Switch [1b21:1806] (rev 01)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+05:02.0 PCI bridge [0604]: ASMedia Technology Inc. ASM1806 4-Port PCIe x2 Gen2 Packet Switch [1b21:1806] (rev 01)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+05:06.0 PCI bridge [0604]: ASMedia Technology Inc. ASM1806 4-Port PCIe x2 Gen2 Packet Switch [1b21:1806] (rev 01)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+05:0e.0 PCI bridge [0604]: ASMedia Technology Inc. ASM1806 4-Port PCIe x2 Gen2 Packet Switch [1b21:1806] (rev 01)
+	Kernel driver in use: pcieport
+	Kernel modules: shpchp
+06:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller [10ec:8125] (rev 05)
+	Subsystem: Realtek Semiconductor Co., Ltd. Device [10ec:0123]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+07:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller [10ec:8125] (rev 05)
+	Subsystem: Realtek Semiconductor Co., Ltd. Device [10ec:0123]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+
+==================================================
+ GPU
+==================================================
+
+# nvidia-smi
+/root/proxmox-summary.sh: line 18: nvidia-smi: command not found
+
+==================================================
+ STORAGE DEVICES
+==================================================
+
+# lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT,MODEL
+NAME          SIZE TYPE FSTYPE     MOUNTPOINT MODEL
+sr0          1024M rom                        PLDS DVD+/-RW DU-8A5LH
+nvme1n1       1.9T disk                       ADATA SX8200PNP
+├─nvme1n1p1   1.9T part zfs_member            
+└─nvme1n1p9     8M part                       
+nvme0n1     465.8G disk                       Samsung SSD 970 EVO Plus 500GB
+├─nvme0n1p1  1007K part                       
+├─nvme0n1p2     1G part vfat                  
+└─nvme0n1p3   464G part zfs_member            
+
+# pvesm status
+Name             Type     Status     Total (KiB)      Used (KiB) Available (KiB)        %
+backup            dir     active       465070720         4977408       460093312    1.07%
+local             dir     active       462387072         2293760       460093312    0.50%
+local-zfs     zfspool     active       460093532              96       460093436    0.00%
+
+# df -hT
+Filesystem       Type      Size  Used Avail Use% Mounted on
+udev             devtmpfs  7.7G     0  7.7G   0% /dev
+tmpfs            tmpfs     1.6G  1.5M  1.6G   1% /run
+rpool/ROOT/pve-1 zfs       444G  4.8G  439G   2% /
+tmpfs            tmpfs     7.8G   66M  7.7G   1% /dev/shm
+efivarfs         efivarfs  256K  156K   96K  62% /sys/firmware/efi/efivars
+tmpfs            tmpfs     5.0M     0  5.0M   0% /run/lock
+tmpfs            tmpfs     7.8G     0  7.8G   0% /tmp
+tmpfs            tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+storage2         zfs       1.9T  128K  1.9T   1% /storage2
+rpool/var-lib-vz zfs       441G  2.2G  439G   1% /var/lib/vz
+rpool            zfs       439G  128K  439G   1% /rpool
+rpool/ROOT       zfs       439G  128K  439G   1% /rpool/ROOT
+rpool/data       zfs       439G  128K  439G   1% /rpool/data
+/dev/fuse        fuse      128M   24K  128M   1% /etc/pve
+tmpfs            tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs            tmpfs     1.6G  4.0K  1.6G   1% /run/user/0
+
+# zpool status
+  pool: rpool
+ state: ONLINE
+  scan: scrub repaired 0B in 00:00:02 with 0 errors on Sun Dec 13 00:24:03 2026
+config:
+
+	NAME                               STATE     READ WRITE CKSUM
+	rpool                              ONLINE       0     0     0
+	  nvme-eui.0025385801ae8e11-part3  ONLINE       0     0     0
+
+errors: No known data errors
+
+  pool: storage2
+ state: ONLINE
+  scan: scrub repaired 0B in 00:00:00 with 0 errors on Sun Dec 13 00:24:01 2026
+config:
+
+	NAME        STATE     READ WRITE CKSUM
+	storage2    ONLINE       0     0     0
+	  nvme1n1   ONLINE       0     0     0
+
+errors: No known data errors
+
+==================================================
+ NETWORK
+==================================================
+
+# ip -br addr
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+nic0             UP             
+enp6s0           UP             fe80::1e86:bff:fe2e:b35c/64 
+enp7s0           UP             fe80::1e86:bff:fe2e:b35d/64 
+vmbr0            UP             10.20.0.10/16 fe80::da9e:f3ff:fe39:7dc2/64 
+
+# ip route
+default via 10.20.0.1 dev vmbr0 proto kernel onlink 
+10.20.0.0/16 dev vmbr0 proto kernel scope link src 10.20.0.10 
+
+# bridge link
+2: nic0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 master vmbr0 state forwarding priority 32 cost 5 
+
+# cat /etc/network/interfaces
+# network interface settings; autogenerated
+# Please do NOT modify this file directly, unless you know what
+# you're doing.
+#
+# If you want to manage parts of the network configuration manually,
+# please utilize the 'source' or 'source-directory' directives to do
+# so.
+# PVE will preserve these directives, but will NOT read its network
+# configuration from sourced files, so do not attempt to move any of
+# the PVE managed interfaces into external files!
+
+auto lo
+iface lo inet loopback
+
+iface nic0 inet manual
+
+auto enp6s0
+iface enp6s0 inet manual
+#2.5 Gb inbound from router
+
+auto enp7s0
+iface enp7s0 inet manual
+#2.5 Gb outbound to LAN
+
+auto vmbr0
+iface vmbr0 inet static
+	address 10.20.0.10/16
+	gateway 10.20.0.1
+	bridge-ports nic0
+	bridge-stp off
+	bridge-fd 0
+
+source /etc/network/interfaces.d/*
+
+==================================================
+ VIRTUAL MACHINES
+==================================================
+
+# qm list
+
+==================================================
+ VM CONFIGURATIONS
+==================================================
+
+==================================================
+ LXC CONTAINERS
+==================================================
+
+# pct list
+
+==================================================
+ IOMMU
+==================================================
+/sys/kernel/iommu_groups/0/devices/0000:00:02.0
+/sys/kernel/iommu_groups/10/devices/0000:00:1f.6
+/sys/kernel/iommu_groups/11/devices/0000:02:00.0
+/sys/kernel/iommu_groups/12/devices/0000:03:00.0
+/sys/kernel/iommu_groups/13/devices/0000:04:00.0
+/sys/kernel/iommu_groups/14/devices/0000:05:00.0
+/sys/kernel/iommu_groups/14/devices/0000:06:00.0
+/sys/kernel/iommu_groups/15/devices/0000:05:02.0
+/sys/kernel/iommu_groups/15/devices/0000:07:00.0
+/sys/kernel/iommu_groups/16/devices/0000:05:06.0
+/sys/kernel/iommu_groups/17/devices/0000:05:0e.0
+/sys/kernel/iommu_groups/1/devices/0000:00:00.0
+/sys/kernel/iommu_groups/2/devices/0000:00:01.0
+/sys/kernel/iommu_groups/2/devices/0000:01:00.0
+/sys/kernel/iommu_groups/3/devices/0000:00:14.0
+/sys/kernel/iommu_groups/3/devices/0000:00:14.2
+/sys/kernel/iommu_groups/4/devices/0000:00:16.0
+/sys/kernel/iommu_groups/5/devices/0000:00:17.0
+/sys/kernel/iommu_groups/6/devices/0000:00:1b.0
+/sys/kernel/iommu_groups/7/devices/0000:00:1c.0
+/sys/kernel/iommu_groups/8/devices/0000:00:1d.0
+/sys/kernel/iommu_groups/9/devices/0000:00:1f.0
+/sys/kernel/iommu_groups/9/devices/0000:00:1f.2
+/sys/kernel/iommu_groups/9/devices/0000:00:1f.3
+/sys/kernel/iommu_groups/9/devices/0000:00:1f.4
+
+==================================================
+ FAILED SERVICES
+==================================================
+
+# systemctl --failed
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+
+==================================================
+ TEMPERATURES
+==================================================
+
+# sensors
+ERROR: Can't get value of subfeature temp3_min: I/O error
+ERROR: Can't get value of subfeature temp3_max: I/O error
+ERROR: Can't get value of subfeature temp4_min: I/O error
+ERROR: Can't get value of subfeature temp4_max: I/O error
+ERROR: Can't get value of subfeature temp5_min: I/O error
+ERROR: Can't get value of subfeature temp5_max: I/O error
+ERROR: Can't get value of subfeature temp6_min: I/O error
+ERROR: Can't get value of subfeature temp6_max: I/O error
+ERROR: Can't get value of subfeature temp7_min: I/O error
+ERROR: Can't get value of subfeature temp7_max: I/O error
+pch_skylake-virtual-0
+Adapter: Virtual device
+temp1:        +47.5°C  
+
+r8169_0_700:00-mdio-0
+Adapter: MDIO adapter
+temp1:        +46.0°C  (high = +120.0°C)
+
+nvme-pci-0100
+Adapter: PCI adapter
+Composite:    +34.9°C  (low  = -273.1°C, high = +84.8°C)
+                       (crit = +84.8°C)
+Sensor 1:     +34.9°C  (low  = -273.1°C, high = +65261.8°C)
+Sensor 2:     +33.9°C  (low  = -273.1°C, high = +65261.8°C)
+
+acpitz-acpi-0
+Adapter: ACPI interface
+temp1:        +27.8°C  
+temp2:        +29.8°C  
+
+dell_smm-isa-00de
+Adapter: ISA adapter
+Processor Fan:   1111 RPM  (min =    0 RPM, max = 4500 RPM)
+Motherboard Fan:  918 RPM  (min =    0 RPM, max = 3700 RPM)
+Ambient:          +28.0°C  
+CPU:              +44.0°C  
+pwm1:                 N/A
+pwm2:                 N/A
+
+coretemp-isa-0000
+Adapter: ISA adapter
+Package id 0:  +40.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 0:        +38.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 1:        +39.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 2:        +38.0°C  (high = +80.0°C, crit = +100.0°C)
+Core 3:        +39.0°C  (high = +80.0°C, crit = +100.0°C)
+
+r8169_0_600:00-mdio-0
+Adapter: MDIO adapter
+temp1:        +46.5°C  (high = +120.0°C)
+
+nvme-pci-0200
+Adapter: PCI adapter
+Composite:    +32.9°C  (low  =  -0.1°C, high = +74.8°C)
+                       (crit = +79.8°C)
+Sensor 2:     +32.9°C  (low  =  +0.0°C, high =  +0.0°C)
+Sensor 3:     +40.9°C  (low  =  +0.0°C, high =  +0.0°C)
+Sensor 4:     +28.9°C  (low  =  +0.0°C, high =  +0.0°C)
+Sensor 5:     +29.9°C  (low  =  +0.0°C, high =  +0.0°C)
+Sensor 6:     +32.9°C  (low  =  +0.0°C, high =  +0.0°C)
+
+
+==================================================
+ END
+==================================================
+Report saved to: /root/proxmox-summary-bm01-20261224-201725.txt
