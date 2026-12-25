@@ -1,4 +1,6 @@
 {
-  "showRibbon": false,
-  "theme": "moonstone"
+  "showRibbon": true,
+  "theme": "obsidian",
+  "showViewHeader": true,
+  "nativeMenus": false
 }
