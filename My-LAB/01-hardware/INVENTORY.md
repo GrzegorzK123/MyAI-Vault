@@ -67,14 +67,20 @@
 - **Pojemność surowa:** 36 TB.
 - **Sieć:** do uzupełnienia / weryfikacji.
 
-## 2. GPUs
+## 2. Others (ex. notebooks)
+| ID    | Manufacturer | Model            | GPU | RAM | HDD | SSD |
+| ----- | ------------ | ---------------- | --- | --- | --- | --- |
+| NOT01 | ASUS         | GeForce RTX 3080 |     |     |     |     |
+| NOT02 | DELL         | Latitude E6510   |     |     |     |     |
+
+## 3. GPUs
 
 | ID    | Manufacturer | Model            | VRAM  | Assigned Node | Status    |
 | ----- | ------------ | ---------------- | ----- | ------------- | --------- |
 | GPU01 | NVIDIA       | GeForce RTX 3080 | 12 GB | BM02          | CURRENT   |
 | GPU02 | NVIDIA       | Quadro P1000     | 4 GB  |               | AVAILABLE |
 
-## 3. Network Equipment
+## 4. Network Equipment
 
 | ID    | Category   | Manufacturer | Model                                                 | Ports                | Speed / Features | Management IP | Status    | Others                            |
 | ----- | ---------- | ------------ | ----------------------------------------------------- | -------------------- | ---------------- | ------------- | --------- | --------------------------------- |
@@ -84,7 +90,7 @@
 | SW03  | Switch     | Cisco        | `Catalyst 2950G`                                      |                      |                  |               | AVAILABLE |                                   |
 | SW04  | Switch     | Linksys      | `SRW2016`                                             | 16                   |                  |               | AVAILABLE |                                   |
 
-## 4. Status Legend
+## 5. Status Legend
 
 - CURRENT — currently operating.
     
@@ -99,7 +105,7 @@
 - DEPRECATED — retired by explicit decision.
     
 
-## 5. Notes
+## 6. Notes
 
 - All available hardware is potentially part of MOJ-LAB.
     

@@ -8,13 +8,13 @@ Screenshot: ![[2026-12-25-10-41-8-No Device-3-01.png]]
 
 ## Process Sequence
 
-| Step | Mode | Capacity | Energy |
-|---|---|---:|---:|
-| 1-1 | C-CV | 0.367 Ah | 1.334 Wh |
-| 1-2 | Wait | - | - |
-| 1-3 | D-CC | 322.90 Ah | 946.35 Wh |
-| 1-4 | Wait | - | - |
-| 1-5 | C-CV | 46.83 Ah | 154.38 Wh |
+| Step | Mode |  Capacity |    Energy |
+| ---- | ---- | --------: | --------: |
+| 1-1  | C-CV |  0.367 Ah |  1.334 Wh |
+| 1-2  | Wait |         - |         - |
+| 1-3  | D-CC | 322.90 Ah | 946.35 Wh |
+| 1-4  | Wait |         - |         - |
+| 1-5  | C-CV |  46.83 Ah | 154.38 Wh |
 
 ## Aggregates by Mode
 
