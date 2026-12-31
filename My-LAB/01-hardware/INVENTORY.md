@@ -30,7 +30,7 @@
 - **CPU:** AMD Ryzen Threadripper 3970X, Zen 2 (Castle Peak), 32 rdzenie / 64 wątki, 3,7 GHz bazowo / do 4,5 GHz boost, 144 MB łącznej pamięci cache, TDP 280 W, sTRX4.
 - **Pamięć CPU:** cztery kanały DDR4, do 3200 MT/s; PCIe 4.0.
 - **RAM:** 128 GB.
-- **GPU:** NVIDIA GeForce RTX 3080, 12 GB VRAM.
+- **GPU:** NVIDIA GeForce RTX 3080, 10 GB VRAM.
 - **Dyski:** 3 × 4 TB Seagate FireCuda 530 (ZP4000GM30013); 2 × 3 TB WDC (WDC30EFRX-68EUZN0).
 - **Specyfikacja CPU:** [AMD Ryzen Threadripper 3970X](https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-threadripper/ryzen-threadripper-3000-series/amd-ryzen-threadripper-3970x.html).
 
@@ -68,10 +68,10 @@
 - **Sieć:** do uzupełnienia / weryfikacji.
 
 ## 2. Others (ex. notebooks)
-| ID    | Manufacturer | Model            | GPU | RAM | HDD | SSD |
-| ----- | ------------ | ---------------- | --- | --- | --- | --- |
-| NOT01 | ASUS         | GeForce RTX 3080 |     |     |     |     |
-| NOT02 | DELL         | Latitude E6510   |     |     |     |     |
+| ID    | Manufacturer | Model            | GPU | RAM  | HDD | SSD |
+| ----- | ------------ | ---------------- | --- | ---- | --- | --- |
+| NOT01 | ASUS         | GeForce RTX 3080 |     |      |     |     |
+| NOT02 | DELL         | Latitude E6510   |     | 8 GB |     |     |
 
 ## 3. GPUs
 
