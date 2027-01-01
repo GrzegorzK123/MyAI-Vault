@@ -8,3 +8,5 @@ Yogurt
 SurfSense
 OpenMausBot
 
+https://github.com/v8/web-tooling-benchmark
+https://github.com/tinygrad/tinygrad
